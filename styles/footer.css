@@ -1,0 +1,13 @@
+footer {
+  display: flex;
+  gap: 16px;
+  padding-block: 24px;
+}
+
+footer span{
+    padding: 4px;
+}
+
+footer span:first-child{
+    margin-right: auto;
+}

@@ -1,5 +1,11 @@
 @import url(global.css);
+@import url(nav.css);
 
 *{
     font-family: "Poppins", sans-serif;
+}
+
+nav{
+    background-color: var(--surface-color);
+    color: var(--text-color-secondary);
 }
